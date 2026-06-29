@@ -365,10 +365,14 @@ body.dark {
   transform: scale(0.85);
   animation: glow-in 1.1s ease-out forwards;
 }
-
 .glow-wrap img {
   position: relative;
   z-index: 1;
+
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+
   border-radius: 50%;
 }
 
@@ -521,9 +525,8 @@ body.dark {
 
   
   .section-container {
-    gap: 4rem;
-    height: 80%;
-  }
+    gap: 8rem;
+}
   
   .section__pic-container {
     height: 400px;
