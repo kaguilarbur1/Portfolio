@@ -576,32 +576,36 @@ body.dark {
 
   /* PROJECTS SECTION */
 
-  #projects {
-    position: relative;
-  }
-
- .color-container {
-    border-color: var(--border);
-    background: var(--card-bg-alt);
+ #projects .about-containers {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 2rem;
 }
 
-  .project-img {
-    border-radius: 2rem;
-    width: 90%;
-    height: 90%
-  }
+#projects .details-container {
+    flex: 0 0 450px;   /* Fixed width */
+    max-width: 450px;
+    min-width: 450px;
 
- .project-title {
-  margin: 1rem;
-  color: var(--text);
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
 }
 
-.project-btn {
-  color: var(--text);
-  border-color: var(--border);
+.job-list {
+    flex: 1;
+    margin-top: 1rem;
+    padding-left: 1.5rem;
+    line-height: 1.8;
 }
 
-
+.job-list li {
+    color: var(--muted);
+}
+#projects .details-container {
+    min-height: 250px;
+}
   /* CONTACT */
 
   #contact {
